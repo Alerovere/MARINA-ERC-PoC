@@ -1,0 +1,38 @@
+# Beach profile — steep reflective beach (synthetic example)
+# Column 1: X  cross-shore distance [m]  (0 = offshore boundary, increases shoreward)
+# Column 2: Z  bed elevation [m MSL]     (negative = below water, positive = above)
+#
+# Profile: steep offshore → nearshore bar → steep beach face → berm
+# Suggested D50: 1.0 – 3.0 mm (coarse sand / fine gravel)
+#
+# X[m], Z[m]
+0,   -10.00
+25,  -9.50
+50,  -9.00
+75,  -8.50
+100, -8.00
+125, -7.40
+150, -6.80
+175, -6.10
+200, -5.40
+215, -4.90
+230, -4.20
+245, -4.60
+260, -4.80
+275, -4.50
+290, -4.00
+310, -3.40
+330, -2.80
+345, -2.20
+355, -1.50
+363, -0.80
+370,  0.00
+378,  1.20
+385,  2.20
+392,  2.90
+398,  3.40
+405,  3.70
+412,  3.90
+420,  4.00
+440,  4.10
+450,  4.10

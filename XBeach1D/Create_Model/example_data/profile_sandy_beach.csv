@@ -1,0 +1,41 @@
+# Beach profile — dissipative sandy beach (synthetic example)
+# Column 1: X  cross-shore distance [m]  (0 = offshore boundary, increases shoreward)
+# Column 2: Z  bed elevation [m MSL]     (negative = below water, positive = above)
+#
+# Profile: flat offshore shelf → gently sloping foreshore → beach face → dune
+# Suggested D50: 0.25 – 0.35 mm (medium sand)
+#
+# X[m], Z[m]
+0,   -8.00
+50,  -8.00
+100, -8.00
+150, -8.00
+200, -8.00
+250, -8.00
+300, -8.00
+350, -8.00
+400, -8.00
+420, -7.33
+440, -6.67
+460, -6.00
+480, -5.33
+500, -4.67
+520, -4.00
+540, -3.33
+560, -2.67
+580, -2.00
+600, -1.33
+620, -0.67
+640, -0.10
+660,  0.40
+680,  1.00
+700,  1.60
+710,  2.20
+720,  2.80
+730,  3.20
+740,  3.50
+750,  3.70
+760,  3.85
+770,  3.95
+780,  4.00
+800,  4.00

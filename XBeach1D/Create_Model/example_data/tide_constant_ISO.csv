@@ -1,0 +1,12 @@
+# Tide record — constant water level at MSL
+# Format: ISO datetime (YYYY-MM-DD HH:MM:SS), water level [m MSL]
+#
+# Use case: still-water test, no tidal forcing.
+# Set SIM_START = "2024-01-15 00:00:00" and tstop <= 86400 s (24 h)
+#
+# datetime,             zeta_m
+2024-01-15 00:00:00,    0.00
+2024-01-15 06:00:00,    0.00
+2024-01-15 12:00:00,    0.00
+2024-01-15 18:00:00,    0.00
+2024-01-16 00:00:00,    0.00
